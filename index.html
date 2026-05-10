@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Taste Corner - Veg Menu</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#111;
+color:white;
+overflow-x:hidden;
+position:relative;
+}
+
+/* Background Image */
+
+body::before{
+content:"";
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80');
+background-size:cover;
+background-position:center;
+opacity:0.12;
+z-index:-2;
+}
+
+body::after{
+content:"";
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:linear-gradient(to bottom,#000000dd,#111111ee);
+z-index:-1;
+}
+
+header{
+text-align:center;
+padding:40px 20px;
+animation:fadeDown 1s ease;
+}
+
+header h1{
+font-size:60px;
+color:#ffb300;
+text-shadow:0 0 20px #ff9800;
+}
+
+header p{
+margin-top:10px;
+color:#ddd;
+font-size:18px;
+}
+
+.menu-title{
+text-align:center;
+margin-bottom:40px;
+}
+
+.menu-title h2{
+font-size:38px;
+color:white;
+}
+
+.container{
+width:90%;
+max-width:1300px;
+margin:auto;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.card{
+background:rgba(255,255,255,0.06);
+border-radius:25px;
+overflow:hidden;
+backdrop-filter:blur(8px);
+transition:0.5s;
+border:1px solid rgba(255,255,255,0.1);
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.03);
+box-shadow:0 0 25px #ff9800;
+}
+
+.card img{
+width:100%;
+height:230px;
+object-fit:cover;
+}
+
+.content{
+padding:20px;
+}
+
+.content h3{
+color:#ffb300;
+font-size:24px;
+}
+
+.content p{
+margin-top:10px;
+color:#ddd;
+font-size:14px;
+}
+
+.price{
+margin-top:15px;
+font-size:24px;
+font-weight:bold;
+}
+
+button{
+width:100%;
+margin-top:15px;
+padding:12px;
+border:none;
+border-radius:12px;
+background:linear-gradient(45deg,#ff9800,#ff5722);
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:0.4s;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+.next{
+text-align:center;
+margin:60px 0;
+}
+
+.next a{
+text-decoration:none;
+padding:15px 35px;
+background:linear-gradient(45deg,#ff9800,#ff5722);
+color:white;
+border-radius:40px;
+font-size:18px;
+font-weight:bold;
+transition:0.4s;
+}
+
+.next a:hover{
+box-shadow:0 0 20px #ff9800;
+}
+
+footer{
+text-align:center;
+padding:25px;
+color:#aaa;
+}
+
+@keyframes fadeDown{
+from{
+opacity:0;
+transform:translateY(-40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Taste Corner</h1>
+<p>Premium Veg Restaurant Menu</p>
+</header>
+
+<div class="menu-title">
+<h2>VEG SPECIAL</h2>
+</div>
+
+<div class="container">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=800&q=80">
+<div class="content">
+<h3>Paneer Butter Masala</h3>
+<p>Rich creamy paneer curry with delicious spices.</p>
+<div class="price">₹220</div>
+<button>Order Now</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=800&q=80">
+<div class="content">
+<h3>Veg Biryani</h3>
+<p>Traditional biryani with aromatic rice and vegetables.</p>
+<div class="price">₹180</div>
+<button>Order Now</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80">
+<div class="content">
+<h3>Masala Dosa</h3>
+<p>Crispy dosa with spicy potato masala filling.</p>
+<div class="price">₹140</div>
+<button>Order Now</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=800&q=80">
+<div class="content">
+<h3>Chole Bhature</h3>
+<p>Punjabi style spicy chole with fluffy bhature.</p>
+<div class="price">₹160</div>
+<button>Order Now</button>
+</div>
+</div>
+
+</div>
+
+<div class="next">
+<a href="nonveg.html">Next ➜ Non-Veg Menu</a>
+</div>
+
+<footer>
+© 2026 Taste Corner | Delicious Food Experience
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Taste Corner - Non Veg Menu</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#111;
+color:white;
+overflow-x:hidden;
+position:relative;
+}
+
+body::before{
+content:"";
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80');
+background-size:cover;
+background-position:center;
+opacity:0.12;
+z-index:-2;
+}
+
+body::after{
+content:"";
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:linear-gradient(to bottom,#000000dd,#111111ee);
+z-index:-1;
+}
+
+header{
+text-align:center;
+padding:40px 20px;
+}
+
+header h1{
+font-size:60px;
+color:#ff4d4d;
+text-shadow:0 0 20px #ff3d3d;
+}
+
+header p{
+margin-top:10px;
+color:#ddd;
+font-size:18px;
+}
+
+.menu-title{
+text-align:center;
+margin-bottom:40px;
+}
+
+.menu-title h2{
+font-size:38px;
+color:white;
+}
+
+.container{
+width:90%;
+max-width:1300px;
+margin:auto;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.card{
+background:rgba(255,255,255,0.06);
+border-radius:25px;
+overflow:hidden;
+backdrop-filter:blur(8px);
+transition:0.5s;
+border:1px solid rgba(255,255,255,0.1);
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.03);
+box-shadow:0 0 25px #ff3d3d;
+}
+
+.card img{
+width:100%;
+height:230px;
+object-fit:cover;
+}
+
+.content{
+padding:20px;
+}
+
+.content h3{
+color:#ff4d4d;
+font-size:24px;
+}
+
+.content p{
+margin-top:10px;
+color:#ddd;
+font-size:14px;
+}
+
+.price{
+margin-top:15px;
+font-size:24px;
+font-weight:bold;
+}
+
+button{
+width:100%;
+margin-top:15px;
+padding:12px;
+border:none;
+border-radius:12px;
+background:linear-gradient(45deg,#ff3d3d,#ff9800);
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+.back{
+text-align:center;
+margin:60px 0;
+}
+
+.back a{
+text-decoration:none;
+padding:15px 35px;
+background:linear-gradient(45deg,#ff3d3d,#ff9800);
+color:white;
+border-radius:40px;
+font-size:18px;
+font-weight:bold;
+}
+
+footer{
+text-align:center;
+padding:25px;
+color:#aaa;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Taste Corner</h1>
+<p>Premium Non Veg Restaurant Menu</p>
+</header>
+
+<div class="menu-title">
+<h2>NON VEG SPECIAL</h2>
+</div>
+
+<div class="container">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=800&q=80">
+<div class="content">
+<h3>Chicken Biryani</h3>
+<p>Hyderabadi dum biryani with spicy chicken flavor.</p>
+<div class="price">₹280</div>
+<button>Order Now</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1529042410759-befb1204b468?auto=format&fit=crop&w=800&q=80">
+<div class="content">
+<h3>Butter Chicken</h3>
+<p>Classic creamy butter chicken served with naan.</p>
+<div class="price">₹320</div>
+<button>Order Now</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=80">
+<div class="content">
+<h3>Tandoori Chicken</h3>
+<p>Hot & smoky grilled chicken with Indian spices.</p>
+<div class="price">₹360</div>
+<button>Order Now</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80">
+<div class="content">
+<h3>Mutton Curry</h3>
+<p>Slow cooked mutton curry with rich spicy gravy.</p>
+<div class="price">₹420</div>
+<button>Order Now</button>
+</div>
+</div>
+
+</div>
+
+<div class="back">
+<a href="index.html">⬅ Back To Veg Menu</a>
+</div>
+
+<footer>
+© 2026 Taste Corner | Delicious Food Experience
+</footer>
+
+</body>
+</html>
